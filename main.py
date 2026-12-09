@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="Pipeline Practice Is my first really project!")
+app = FastAPI(title="Pipeline Practice Is my first really project!2")
 
 @app.get("/")
 def root():
